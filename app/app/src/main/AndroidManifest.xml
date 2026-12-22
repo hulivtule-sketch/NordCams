@@ -16,8 +16,7 @@
         android:allowBackup="false"
         android:label="NORD CAMS"
         android:theme="@android:style/Theme.Material.NoActionBar"
-        android:usesCleartextTraffic="true"
-        android:supportsRtl="true">
+        android:usesCleartextTraffic="true">
 
         <activity
             android:name=".MainActivity"
